@@ -1,5 +1,6 @@
 package com.example.moviesapp.presentation.ui.activity
 
+import com.example.moviesapp.BuildConfig
 import android.annotation.SuppressLint
 import android.os.Bundle
 import android.widget.Button
@@ -15,7 +16,7 @@ import com.google.android.youtube.player.YouTubePlayerView
 
 class MovieActivity : YouTubeBaseActivity() {
 
-    val YOUTUBE_API_KEY = "AIzaSyDsBGIkjg7UVhMLaAE_q_v8-vxHna3gOMI"
+    val YOUTUBE_API_KEY = BuildConfig.YOUTUBE_API_KEY
 
     private var favList = Favorites()
     private lateinit var youTubePlayer: YouTubePlayerView

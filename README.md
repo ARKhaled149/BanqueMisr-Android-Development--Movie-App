@@ -74,7 +74,7 @@ Base URL: `https://our-movie-service.herokuapp.com/`. The backend itself is not 
 Notes:
 
 - The app needs internet access and a reachable backend at the base URL above.
-- Trailer playback uses the YouTube Android Player API, which relies on the YouTube app being installed on the device, and a YouTube API key set as `YOUTUBE_API_KEY` in `MovieActivity.kt`.
+- Trailer playback uses the YouTube Android Player API, which relies on the YouTube app being installed on the device, and a YouTube API key: put `YOUTUBE_API_KEY=<your key>` in `local.properties` (git-ignored); the build passes it to `BuildConfig.YOUTUBE_API_KEY`.
 
 ## Author
 
